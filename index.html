@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشيف أحمد — نزّل التطبيق</title>
+<meta name="description" content="تطبيق الشيف أحمد: دفتر وصفات الحلويات — غربي وشرقي، بالكيلو.">
+<meta name="theme-color" content="#211911">
+<style>
+  :root{
+    --brown-900:#1b140d;
+    --brown-800:#211911;
+    --brown-700:#2b2015;
+    --gold:#d9b451;
+    --gold-light:#f0d489;
+    --cream:#f4e8cd;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:radial-gradient(120% 80% at 50% 0%, #33261a 0%, var(--brown-800) 45%, var(--brown-900) 100%);
+    color:var(--cream);
+    font-family:"Segoe UI","Noto Naskh Arabic","Tahoma",system-ui,-apple-system,sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px 18px 40px;
+    -webkit-text-size-adjust:100%;
+  }
+  main{width:100%;max-width:420px;text-align:center}
+  .hat{width:132px;height:132px;margin:0 auto 14px;display:block}
+  h1{
+    font-size:2rem;
+    line-height:1.25;
+    margin:0 0 6px;
+    color:var(--gold-light);
+    letter-spacing:.5px;
+    font-weight:700;
+  }
+  .latin{
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    direction:ltr;
+    font-size:.82rem;
+    letter-spacing:.34em;
+    color:var(--gold);
+    margin:0 0 22px;
+    font-weight:600;
+  }
+  .tagline{
+    font-size:1.12rem;
+    line-height:1.7;
+    margin:0 0 28px;
+    color:var(--cream);
+    opacity:.95;
+  }
+  .download{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    padding:19px 22px;
+    background:linear-gradient(180deg,var(--gold-light),var(--gold));
+    color:#2a1f12;
+    font-size:1.16rem;
+    font-weight:700;
+    text-decoration:none;
+    border-radius:16px;
+    border:1px solid rgba(255,255,255,.25);
+    box-shadow:0 10px 24px rgba(0,0,0,.35);
+  }
+  .download:active{transform:translateY(1px)}
+  .download svg{flex:0 0 auto}
+  .note{
+    margin:26px 0 0;
+    padding:16px 18px;
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(217,180,81,.28);
+    border-radius:14px;
+    text-align:right;
+    font-size:.94rem;
+    line-height:1.85;
+    color:#e6d9bf;
+  }
+  .note b{color:var(--gold-light);font-weight:700}
+  .note ol{margin:8px 0 0;padding-inline-start:1.2rem}
+  .note li{margin:2px 0}
+  .size{margin:14px 0 0;font-size:.8rem;color:#b9a888}
+</style>
+</head>
+<body>
+<main>
+  <svg class="hat" viewBox="0 0 120 120" role="img" aria-label="شعار الشيف أحمد">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f3dc9c"/>
+        <stop offset="1" stop-color="#cfaa48"/>
+      </linearGradient>
+    </defs>
+    <g fill="url(#g)">
+      <circle cx="36" cy="52" r="17"/>
+      <circle cx="84" cy="52" r="17"/>
+      <circle cx="60" cy="38" r="21"/>
+      <path d="M40 52h40v30H40z"/>
+      <rect x="36" y="82" width="48" height="14" rx="4"/>
+    </g>
+  </svg>
+
+  <h1>الشيف أحمد</h1>
+  <p class="latin">CHEF AHMED</p>
+
+  <p class="tagline">دفتر وصفات الحلويات — غربي وشرقي، بالكيلو</p>
+
+  <a class="download" href="chef-ahmed.apk" download="chef-ahmed.apk" rel="noopener">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2a1f12" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v12"/>
+      <path d="m7 11 5 5 5-5"/>
+      <path d="M4 20h16"/>
+    </svg>
+    نزّل التطبيق
+  </a>
+
+  <div class="note">
+    <b>التثبيت على أندرويد:</b>
+    <ol>
+      <li>افتح الملف اللي نزّلته من شريط التنزيلات.</li>
+      <li>لو ظهرت رسالة تحذير، اسمح بالتثبيت من المصدر ده.</li>
+      <li>اضغط «تثبيت».</li>
+    </ol>
+  </div>
+
+  <p class="size">أندرويد فقط · ‏5.3 ميجابايت</p>
+</main>
+</body>
+</html>
